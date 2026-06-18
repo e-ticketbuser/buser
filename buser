@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finalizar Compra</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:linear-gradient(180deg,#7b14d9,#9b35f0);
+  display:flex;
+  justify-content:center;
+  padding:40px 15px;
+}
+.card{
+  background:#fff;
+  max-width:480px;
+  width:100%;
+  border-radius:12px;
+  padding:25px;
+  box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+h2{margin-top:0}
+input{
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:1px solid #ddd;
+  border-radius:6px;
+}
+button, a{
+  display:block;
+  text-align:center;
+  background:#7b14d9;
+  color:#fff;
+  padding:14px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+  margin-top:20px;
+}
+.total{
+  display:flex;
+  justify-content:space-between;
+  font-size:20px;
+  font-weight:bold;
+  margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Finalizar Compra</h2>
+  <p>Preencha seus dados para continuar.</p>
+
+  <input placeholder="Nome completo">
+  <input placeholder="E-mail">
+  <input placeholder="Telefone">
+  <input placeholder="CEP">
+  <input placeholder="Cidade">
+
+  <div class="total">
+    <span>Total a pagar:</span>
+    <span>R$ 547,00</span>
+  </div>
+
+  <a href="COLE_AQUI_SEU_LINK_DE_PAGAMENTO">
+    Finalizar Compra
+  </a>
+</div>
+
+</body>
+</html>
